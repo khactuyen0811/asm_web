@@ -11,6 +11,7 @@ async function getCart() {
     }
 }
 
+
 async function saveCart(cart) {
     try {
         await fetch('/api/cart.php', {
